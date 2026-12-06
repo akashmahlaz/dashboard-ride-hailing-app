@@ -57,6 +57,7 @@
     "highlight.js": "^11.11.1",
     "lucide-react": "^0.577.0",
     "next-themes": "^0.4.6",
+    "nitro": "^3.0.261103-rc",
     "radix-ui": "^1.8.1",
     "react": "^19.2.0",
     "react-day-picker": "^10.0.2",
